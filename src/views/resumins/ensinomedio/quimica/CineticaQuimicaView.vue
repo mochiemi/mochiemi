@@ -4,7 +4,7 @@
       <nav class="breadcrumb" aria-label="Você está aqui">
         <router-link to="/resumins">Resumins</router-link>
         <span class="breadcrumb__sep" aria-hidden="true">/</span>
-        <span>Ensino médio</span>
+        <router-link to="/resumins/ensino-medio">Ensino médio</router-link>
         <span class="breadcrumb__sep" aria-hidden="true">/</span>
         <span>Química</span>
       </nav>
@@ -13,9 +13,9 @@
         <p class="intro__eyebrow">QUÍMICA · CINÉTICA</p>
         <h1 class="intro__title">Cinética química</h1>
         <p class="intro__lead">
-          A cinética estuda com que rapidez uma reação acontece — e o que é
-          capaz de acelerá-la ou retardá-la. Aqui entram colisões, energia de
-          ativação, catalisadores e a lei da velocidade.
+          A cinética estuda com que rapidez uma reação acontece — e o que é capaz de acelerá-la ou
+          retardá-la. Aqui entram colisões, energia de ativação, catalisadores e a lei da
+          velocidade.
         </p>
         <div class="intro__meta">
           <span>Guia de estudo</span>
@@ -43,10 +43,9 @@
             </div>
           </header>
           <p>
-            A cinética química estuda a velocidade das reações e os fatores que
-            a influenciam. A termoquímica responde <em>se</em> a reação ocorre
-            e com qual variação de energia; a cinética responde
-            <em>com que rapidez</em> ela ocorre.
+            A cinética química estuda a velocidade das reações e os fatores que a influenciam. A
+            termoquímica responde <em>se</em> a reação ocorre e com qual variação de energia; a
+            cinética responde <em>com que rapidez</em> ela ocorre.
           </p>
 
           <div
@@ -69,25 +68,23 @@
             <section class="concept-panel concept-panel--mint">
               <h3>Colisões eficazes</h3>
               <p>
-                Para reagir, as partículas precisam colidir com energia
-                suficiente e orientação adequada. Nem toda colisão gera
-                produto — só as eficazes contam para a velocidade.
+                Para reagir, as partículas precisam colidir com energia suficiente e orientação
+                adequada. Nem toda colisão gera produto — só as eficazes contam para a velocidade.
               </p>
             </section>
 
             <section class="concept-panel concept-panel--rose">
               <h3>Atenção ao sinal</h3>
               <p>
-                A concentração de reagente diminui com o tempo, então
-                Δ[reagente] é negativo. Como velocidade é uma grandeza
-                positiva, usa-se o módulo da variação.
+                A concentração de reagente diminui com o tempo, então Δ[reagente] é negativo. Como
+                velocidade é uma grandeza positiva, usa-se o módulo da variação.
               </p>
             </section>
           </div>
 
           <p class="card-note">
-            A velocidade média é medida em <strong>mol·L⁻¹·s⁻¹</strong> (ou
-            mol·L⁻¹·min⁻¹): concentração por unidade de tempo.
+            A velocidade média é medida em <strong>mol·L⁻¹·s⁻¹</strong> (ou mol·L⁻¹·min⁻¹):
+            concentração por unidade de tempo.
           </p>
         </article>
 
@@ -100,32 +97,32 @@
             </div>
           </header>
           <p>
-            A <strong>energia de ativação (Ea)</strong> é a energia mínima que
-            os reagentes precisam ter para que a colisão resulte em reação.
-            Ea alta deixa a reação lenta; Ea baixa deixa a reação rápida.
+            A <strong>energia de ativação (Ea)</strong> é a energia mínima que os reagentes precisam
+            ter para que a colisão resulte em reação. Ea alta deixa a reação lenta; Ea baixa deixa a
+            reação rápida.
           </p>
 
           <div class="two-columns">
             <section class="concept-panel concept-panel--rose">
               <h3>ΔH &lt; 0 — exotérmica</h3>
               <p>
-                Os produtos ficam com menos energia que os reagentes, então o
-                processo libera calor para o ambiente.
+                Os produtos ficam com menos energia que os reagentes, então o processo libera calor
+                para o ambiente.
               </p>
             </section>
             <section class="concept-panel concept-panel--mint">
               <h3>ΔH &gt; 0 — endotérmica</h3>
               <p>
-                Os produtos ficam com mais energia que os reagentes, então o
-                processo absorve calor do ambiente.
+                Os produtos ficam com mais energia que os reagentes, então o processo absorve calor
+                do ambiente.
               </p>
             </section>
           </div>
 
           <p>
             A variação de entalpia é
-            <span class="equation">ΔH = H<sub>produtos</sub> − H<sub>reagentes</sub></span>.
-            Ela informa <em>sentido</em> de energia, não rapidez.
+            <span class="equation">ΔH = H<sub>produtos</sub> − H<sub>reagentes</sub></span
+            >. Ela informa <em>sentido</em> de energia, não rapidez.
           </p>
 
           <div class="graph-grid">
@@ -171,17 +168,15 @@
           </div>
 
           <p class="card-note">
-            <strong>ΔH não determina velocidade.</strong> Uma reação pode ser
-            muito exotérmica e ainda assim lenta: quem controla a rapidez é a
-            energia de ativação.
+            <strong>ΔH não determina velocidade.</strong> Uma reação pode ser muito exotérmica e
+            ainda assim lenta: quem controla a rapidez é a energia de ativação.
           </p>
 
           <section class="worked-example">
             <h3>Catalisadores</h3>
             <p>
-              Aumentam a velocidade da reação sem serem consumidos ao final.
-              Oferecem um caminho alternativo com menor Ea, por isso mais
-              colisões passam a ser eficazes.
+              Aumentam a velocidade da reação sem serem consumidos ao final. Oferecem um caminho
+              alternativo com menor Ea, por isso mais colisões passam a ser eficazes.
             </p>
             <ul class="key-points">
               <li>Não alteram o ΔH da reação.</li>
@@ -200,8 +195,8 @@
             </div>
           </header>
           <p>
-            Todos os fatores abaixo mudam a frequência ou a eficácia das
-            colisões — exceto o catalisador, que muda a barreira de energia.
+            Todos os fatores abaixo mudam a frequência ou a eficácia das colisões — exceto o
+            catalisador, que muda a barreira de energia.
           </p>
 
           <div class="table-scroll">
@@ -221,8 +216,8 @@
                   <th scope="row">Temperatura</th>
                   <td>↑ T → ↑ velocidade</td>
                   <td>
-                    Mais energia cinética → mais colisões eficazes (regra
-                    prática: cerca de dobro a cada 10 °C)
+                    Mais energia cinética → mais colisões eficazes (regra prática: cerca de dobro a
+                    cada 10 °C)
                   </td>
                 </tr>
                 <tr>
@@ -255,9 +250,8 @@
           </div>
 
           <p class="card-note">
-            Aumentar a temperatura não “empurra” o equilíbrio para um lado
-            nesta lista: aqui o assunto é apenas a rapidez com que ele é
-            alcançado.
+            Aumentar a temperatura não “empurra” o equilíbrio para um lado nesta lista: aqui o
+            assunto é apenas a rapidez com que ele é alcançado.
           </p>
         </article>
 
@@ -271,8 +265,7 @@
           </header>
           <p>
             Para a reação genérica
-            <span class="equation">aA + bB → produtos</span>, a lei da
-            velocidade é escrita como:
+            <span class="equation">aA + bB → produtos</span>, a lei da velocidade é escrita como:
           </p>
 
           <div
@@ -287,22 +280,17 @@
           <ul class="key-points">
             <li><strong>v</strong> — velocidade da reação.</li>
             <li>
-              <strong>k</strong> — constante de velocidade: depende da
-              temperatura e do catalisador.
+              <strong>k</strong> — constante de velocidade: depende da temperatura e do catalisador.
             </li>
-            <li>
-              <strong>[A] e [B]</strong> — concentrações dos reagentes, em
-              mol/L.
-            </li>
-            <li>
-              <strong>m e n</strong> — ordens parciais; a ordem total é
-              m + n.
-            </li>
+            <li><strong>[A] e [B]</strong> — concentrações dos reagentes, em mol/L.</li>
+            <li><strong>m e n</strong> — ordens parciais; a ordem total é m + n.</li>
           </ul>
 
           <div class="table-scroll">
             <table class="data-table">
-              <caption>Exemplos de leis de velocidade e ordens</caption>
+              <caption>
+                Exemplos de leis de velocidade e ordens
+              </caption>
               <thead>
                 <tr>
                   <th scope="col">Lei da velocidade</th>
@@ -348,9 +336,9 @@
 
           <p class="card-note">
             A lei da velocidade é determinada
-            <strong>experimentalmente</strong>: os expoentes não são, em geral,
-            os coeficientes da equação balanceada. Na ordem zero a velocidade é
-            constante e não depende da concentração.
+            <strong>experimentalmente</strong>: os expoentes não são, em geral, os coeficientes da
+            equação balanceada. Na ordem zero a velocidade é constante e não depende da
+            concentração.
           </p>
         </article>
 
@@ -363,17 +351,16 @@
             </div>
           </header>
           <p>
-            A constante <strong>k</strong> é o fator de proporcionalidade da
-            lei da velocidade. Ela depende da temperatura (aumenta com ela) e
-            do catalisador, mas <strong>não</strong> depende da concentração
-            dos reagentes. Sua unidade varia com a ordem total.
+            A constante <strong>k</strong> é o fator de proporcionalidade da lei da velocidade. Ela
+            depende da temperatura (aumenta com ela) e do catalisador, mas
+            <strong>não</strong> depende da concentração dos reagentes. Sua unidade varia com a
+            ordem total.
           </p>
 
           <section class="worked-example">
             <h3>Exemplo: determinando as ordens</h3>
             <p>
-              Para a reação A + B → C, foram obtidos os dados abaixo, todos na
-              mesma temperatura:
+              Para a reação A + B → C, foram obtidos os dados abaixo, todos na mesma temperatura:
             </p>
 
             <div class="table-scroll">
@@ -414,28 +401,24 @@
 
             <ol class="steps">
               <li>
-                <strong>Ordem em A</strong> — compare 1 e 2, com [B] constante:
-                [A] dobra e v dobra, então m = 1.
+                <strong>Ordem em A</strong> — compare 1 e 2, com [B] constante: [A] dobra e v dobra,
+                então m = 1.
               </li>
               <li>
-                <strong>Ordem em B</strong> — compare 1 e 3, com [A] constante:
-                [B] dobra e v não muda, então n = 0.
+                <strong>Ordem em B</strong> — compare 1 e 3, com [A] constante: [B] dobra e v não
+                muda, então n = 0.
               </li>
+              <li><strong>Lei da velocidade</strong> — v = k[A]¹[B]⁰ = k[A]; ordem total = 1.</li>
               <li>
-                <strong>Lei da velocidade</strong> — v = k[A]¹[B]⁰ = k[A];
-                ordem total = 1.
-              </li>
-              <li>
-                <strong>Valor de k</strong> — usando o experimento 1:
-                k = v / [A] = 2,0 × 10⁻³ / 0,10 = 2,0 × 10⁻² s⁻¹.
+                <strong>Valor de k</strong> — usando o experimento 1: k = v / [A] = 2,0 × 10⁻³ /
+                0,10 = 2,0 × 10⁻² s⁻¹.
               </li>
             </ol>
           </section>
 
           <p class="card-note">
-            Dois experimentos que só variam um reagente já permitem descobrir a
-            ordem daquele reagente: compare a razão entre as concentrações com
-            a razão entre as velocidades.
+            Dois experimentos que só variam um reagente já permitem descobrir a ordem daquele
+            reagente: compare a razão entre as concentrações com a razão entre as velocidades.
           </p>
         </article>
 
@@ -446,30 +429,19 @@
             <li>A energia de ativação é a barreira; o catalisador reduz a Ea.</li>
             <li>ΔH indica se a reação é exotérmica ou endotérmica, não a rapidez.</li>
             <li>
-              Temperatura, concentração, pressão, superfície de contato e
-              catalisador alteram a velocidade.
+              Temperatura, concentração, pressão, superfície de contato e catalisador alteram a
+              velocidade.
             </li>
-            <li>
-              Catalisador não é consumido e não altera ΔH nem o equilíbrio
-              final.
-            </li>
-            <li>
-              A lei da velocidade é determinada experimentalmente, não pela
-              estequiometria.
-            </li>
+            <li>Catalisador não é consumido e não altera ΔH nem o equilíbrio final.</li>
+            <li>A lei da velocidade é determinada experimentalmente, não pela estequiometria.</li>
             <li>Ordem total = soma dos expoentes (m + n).</li>
-            <li>
-              k não muda com concentração, mas muda com temperatura e
-              catalisador.
-            </li>
-            <li>
-              Ordem zero → velocidade constante, independente da concentração.
-            </li>
+            <li>k não muda com concentração, mas muda com temperatura e catalisador.</li>
+            <li>Ordem zero → velocidade constante, independente da concentração.</li>
             <li>A etapa lenta do mecanismo determina a lei da velocidade.</li>
           </ul>
           <p class="study-note__source">
-            Conteúdo elaborado a partir do material “Cinética Química, energia
-            de ativação e outros”, enviado para este resumo.
+            Conteúdo elaborado a partir do material “Cinética Química, energia de ativação e
+            outros”, enviado para este resumo.
           </p>
         </aside>
 
@@ -478,10 +450,7 @@
             <span>Voltar</span>
             ← Todos os resumos
           </router-link>
-          <router-link
-            class="topic-nav__link"
-            to="/resumins/ensinomedio/quimica/equilibrio"
-          >
+          <router-link class="topic-nav__link" to="/resumins/ensino-medio/quimica/equilibrio">
             <span>Anterior</span>
             Equilíbrio químico →
           </router-link>

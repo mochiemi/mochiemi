@@ -35,12 +35,24 @@ const router = createRouter({
       component: () => import('@/views/ResuminsView.vue'),
     },
     {
-      path: '/resumins/ensinomedio/quimica/equilibrio',
+      path: '/resumins/ensino-medio',
+      name: 'ResuminsEnsinoMedio',
+      component: () => import('@/views/resumins/EnsinoMedioView.vue'),
+    },
+    {
+      path: '/resumins/facul',
+      name: 'ResuminsFacul',
+      component: () => import('@/views/resumins/FaculView.vue'),
+    },
+    {
+      path: '/resumins/ensino-medio/quimica/equilibrio',
+      alias: '/resumins/ensinomedio/quimica/equilibrio',
       name: 'ResuminsQuimicaEquilibrio',
       component: () => import('@/views/resumins/ensinomedio/quimica/EquilibrioQuimicoView.vue'),
     },
     {
-      path: '/resumins/ensinomedio/quimica/cinetica',
+      path: '/resumins/ensino-medio/quimica/cinetica',
+      alias: '/resumins/ensinomedio/quimica/cinetica',
       name: 'ResuminsQuimicaCinetica',
       component: () => import('@/views/resumins/ensinomedio/quimica/CineticaQuimicaView.vue'),
     },
@@ -48,7 +60,8 @@ const router = createRouter({
       path: '/resumins/unifal/farmacovigilancia',
       alias: '/resumins/unifal/farmacovigilancia.view',
       name: 'ResuminsUnifalFarmacovigilancia',
-      component: () => import('@/views/resumins/unifal/farmacovigilancia/FarmacovigilanciaIndexView.vue'),
+      component: () =>
+        import('@/views/resumins/unifal/farmacovigilancia/FarmacovigilanciaIndexView.vue'),
     },
     {
       path: '/resumins/unifal/farmacovigilancia/resumogeral',
@@ -103,13 +116,74 @@ const router = createRouter({
       path: '/resumins/unifal/operacoes',
       alias: '/resumins/unifal/operacoes.view',
       name: 'ResuminsUnifalOperacoes',
-      component: () => import('@/views/resumins/unifal/OperacoesResumoGeralView.vue'),
+      component: () => import('@/views/resumins/unifal/operacoes/OperacoesIndexView.vue'),
+    },
+    {
+      path: '/resumins/unifal/operacoes/conceitos',
+      name: 'ResuminsUnifalOperacoesConceitos',
+      component: () => import('@/views/resumins/unifal/operacoes/ConceitosBasicosView.vue'),
+    },
+    {
+      path: '/resumins/unifal/operacoes/fluidos',
+      name: 'ResuminsUnifalOperacoesFluidos',
+      component: () => import('@/views/resumins/unifal/operacoes/FluidosView.vue'),
+    },
+    {
+      path: '/resumins/unifal/operacoes/solidos',
+      name: 'ResuminsUnifalOperacoesSolidos',
+      component: () => import('@/views/resumins/unifal/operacoes/SolidosParticuladosView.vue'),
+    },
+    {
+      path: '/resumins/unifal/operacoes/cominuicao',
+      name: 'ResuminsUnifalOperacoesCominuicao',
+      component: () => import('@/views/resumins/unifal/operacoes/CominuicaoView.vue'),
+    },
+    {
+      path: '/resumins/unifal/operacoes/mistura',
+      name: 'ResuminsUnifalOperacoesMistura',
+      component: () => import('@/views/resumins/unifal/operacoes/MisturaView.vue'),
+    },
+    {
+      path: '/resumins/unifal/operacoes/sedimentacao',
+      name: 'ResuminsUnifalOperacoesSedimentacao',
+      component: () =>
+        import('@/views/resumins/unifal/operacoes/SedimentacaoCentrifugacaoView.vue'),
     },
     {
       path: '/resumins/unifal/operacoes/filtracao',
-      alias: '/resumins/unifal/operacoes/filtracao.view',
       name: 'ResuminsUnifalOperacoesFiltracao',
+      component: () => import('@/views/resumins/unifal/operacoes/FiltracaoView.vue'),
+    },
+    {
+      path: '/resumins/unifal/operacoes/filtracao/exercicios',
+      alias: '/resumins/unifal/operacoes/filtracao.view',
+      name: 'ResuminsUnifalOperacoesFiltracaoExercicios',
       component: () => import('@/views/resumins/unifal/OperacoesFiltracaoView.vue'),
+    },
+    {
+      path: '/resumins/unifal/operacoes/transferencia-massa',
+      name: 'ResuminsUnifalOperacoesTransferenciaMassa',
+      component: () => import('@/views/resumins/unifal/operacoes/TransferenciaMassaView.vue'),
+    },
+    {
+      path: '/resumins/unifal/operacoes/destilacao',
+      name: 'ResuminsUnifalOperacoesDestilacao',
+      component: () => import('@/views/resumins/unifal/operacoes/DestilacaoView.vue'),
+    },
+    {
+      path: '/resumins/unifal/operacoes/adsorcao',
+      name: 'ResuminsUnifalOperacoesAdsorcao',
+      component: () => import('@/views/resumins/unifal/operacoes/AdsorcaoView.vue'),
+    },
+    {
+      path: '/resumins/unifal/operacoes/extracao',
+      name: 'ResuminsUnifalOperacoesExtracao',
+      component: () => import('@/views/resumins/unifal/operacoes/ExtracaoView.vue'),
+    },
+    {
+      path: '/resumins/unifal/operacoes/secagem',
+      name: 'ResuminsUnifalOperacoesSecagem',
+      component: () => import('@/views/resumins/unifal/operacoes/SecagemLiofilizacaoView.vue'),
     },
     {
       path: '/resumins/unifal/farmacotec1',
@@ -119,12 +193,14 @@ const router = createRouter({
     {
       path: '/resumins/unifal/farmacotec1/classificacao',
       name: 'ResuminsFarmacotec1Classificacao',
-      component: () => import('@/views/resumins/unifal/farmacotec1/ClassificacaoMedicamentosView.vue'),
+      component: () =>
+        import('@/views/resumins/unifal/farmacotec1/ClassificacaoMedicamentosView.vue'),
     },
     {
       path: '/resumins/unifal/farmacotec1/conservacao',
       name: 'ResuminsFarmacotec1Conservacao',
-      component: () => import('@/views/resumins/unifal/farmacotec1/ConservacaoAcondicionamentoView.vue'),
+      component: () =>
+        import('@/views/resumins/unifal/farmacotec1/ConservacaoAcondicionamentoView.vue'),
     },
     {
       path: '/resumins/unifal/farmacotec1/adjuvantes',
@@ -179,12 +255,14 @@ const router = createRouter({
     {
       path: '/resumins/unifal/farmacotec1/formas',
       name: 'ResuminsFarmacotec1Formas',
-      component: () => import('@/views/resumins/unifal/farmacotec1/formas/FormasFarmaceuticasView.vue'),
+      component: () =>
+        import('@/views/resumins/unifal/farmacotec1/formas/FormasFarmaceuticasView.vue'),
     },
     {
       path: '/resumins/unifal/farmacotec1/formas/iodeto',
       name: 'ResuminsFarmacotec1FormasIodeto',
-      component: () => import('@/views/resumins/unifal/farmacotec1/formas/FormasIodetoPotassioView.vue'),
+      component: () =>
+        import('@/views/resumins/unifal/farmacotec1/formas/FormasIodetoPotassioView.vue'),
     },
     {
       path: '/resumins/unifal/farmacotec1/formas/xarope',
@@ -201,12 +279,14 @@ const router = createRouter({
     {
       path: '/resumins/unifal/farmacotec1/formas/tintura',
       name: 'ResuminsFarmacotec1FormasTintura',
-      component: () => import('@/views/resumins/unifal/farmacotec1/formas/FormasTinturaBeladonaView.vue'),
+      component: () =>
+        import('@/views/resumins/unifal/farmacotec1/formas/FormasTinturaBeladonaView.vue'),
     },
     {
       path: '/resumins/unifal/farmacotec1/formas/colirio',
       name: 'ResuminsFarmacotec1FormasColirio',
-      component: () => import('@/views/resumins/unifal/farmacotec1/formas/FormasColirioZincoView.vue'),
+      component: () =>
+        import('@/views/resumins/unifal/farmacotec1/formas/FormasColirioZincoView.vue'),
     },
     {
       path: '/resumins/unifal/farmacotec1/formas/otologico',
@@ -217,7 +297,8 @@ const router = createRouter({
     {
       path: '/resumins/unifal/farmacotec1/formas/errino',
       name: 'ResuminsFarmacotec1FormasErrino',
-      component: () => import('@/views/resumins/unifal/farmacotec1/formas/FormasErrinoNafazolinaView.vue'),
+      component: () =>
+        import('@/views/resumins/unifal/farmacotec1/formas/FormasErrinoNafazolinaView.vue'),
     },
     {
       path: '/resumins/unifal/farmacotec1/formas/suspensao',

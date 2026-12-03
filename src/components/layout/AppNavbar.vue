@@ -3,12 +3,7 @@
     <div class="navbar__inner">
       <!-- Marca: logo + nome do site -->
       <router-link to="/" class="navbar__brand" @click="closeMenu">
-        <img
-          class="navbar__logo"
-          src="../../assets/images/4-leaf.png"
-          alt=""
-          aria-hidden="true"
-        />
+        <img class="navbar__logo" src="../../assets/images/4-leaf.png" alt="" aria-hidden="true" />
         <span class="navbar__brand-name">Mochi<em>Lab</em></span>
       </router-link>
 
@@ -46,11 +41,7 @@
               @click="toggleGroup(item.label)"
             >
               {{ item.label }}
-              <OhVueIcon
-                name="oi-chevron-down"
-                class="navbar__chevron"
-                aria-hidden="true"
-              />
+              <OhVueIcon name="oi-chevron-down" class="navbar__chevron" aria-hidden="true" />
             </button>
 
             <div :id="groupId(item.label)" class="navbar__submenu">
@@ -71,11 +62,7 @@
         <ThemeToggle class="navbar__theme" />
       </nav>
 
-      <HamburgerButton
-        :is-open="menuOpen"
-        class="navbar__hamburger"
-        @toggle="toggleMenu"
-      />
+      <HamburgerButton :is-open="menuOpen" class="navbar__hamburger" @toggle="toggleMenu" />
     </div>
 
     <!-- Overlay do menu mobile: clique fora fecha.
@@ -116,7 +103,16 @@ const links = [
     label: 'Ferramentas',
     children: [
       { to: '/horarios', label: 'Horários' },
-      { to: '/resumins', label: 'Resumins' },
+      {
+        to: '/resumins/ensino-medio',
+        label: 'Resumins · Ensino médio',
+        also: ['/resumins/ensinomedio'],
+      },
+      {
+        to: '/resumins/facul',
+        label: 'Resumins · Facul',
+        also: ['/resumins/unifal'],
+      },
     ],
   },
 ]
@@ -124,17 +120,13 @@ const links = [
 /** Verifica se o link corresponde à rota atual (inclusive sub-rotas). */
 const isActive = (link) =>
   [link.to, ...(link.also || [])].some(
-    (base) =>
-      route.path === base ||
-      (base !== '/' && route.path.startsWith(`${base}/`)),
+    (base) => route.path === base || (base !== '/' && route.path.startsWith(`${base}/`)),
   )
 
 /** O grupo fica "ativo" se qualquer filho estiver ativo. */
-const isGroupActive = (group) =>
-  group.children.some((child) => isActive(child))
+const isGroupActive = (group) => group.children.some((child) => isActive(child))
 
-const groupId = (label) =>
-  `nav-group-${label.toLowerCase().replace(/\s+/g, '-')}`
+const groupId = (label) => `nav-group-${label.toLowerCase().replace(/\s+/g, '-')}`
 
 function toggleGroup(label) {
   openGroup.value = openGroup.value === label ? '' : label
@@ -149,10 +141,13 @@ function closeMenu() {
 }
 
 // Fecha drawer e accordion ao trocar de rota
-watch(() => route.fullPath, () => {
-  closeMenu()
-  openGroup.value = ''
-})
+watch(
+  () => route.fullPath,
+  () => {
+    closeMenu()
+    openGroup.value = ''
+  },
+)
 
 // ESC fecha o drawer e o submenu aberto
 function handleKeydown(event) {

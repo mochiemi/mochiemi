@@ -8,7 +8,9 @@
         <span class="breadcrumb__sep" aria-hidden="true">/</span>
         <router-link to="/resumins/unifal/operacoes">Operações Unitárias</router-link>
         <span class="breadcrumb__sep" aria-hidden="true">/</span>
-        <span>Filtração</span>
+        <router-link to="/resumins/unifal/operacoes/filtracao">Filtração</router-link>
+        <span class="breadcrumb__sep" aria-hidden="true">/</span>
+        <span>Exercícios</span>
       </nav>
 
       <header class="intro">
@@ -686,13 +688,13 @@
         </aside>
 
         <nav class="topic-nav" aria-label="Navegação entre resumos">
+          <router-link class="topic-nav__link" to="/resumins/unifal/operacoes/filtracao">
+            <span>Teoria</span>
+            ← Filtração: fundamentos
+          </router-link>
           <router-link class="topic-nav__link" to="/resumins/unifal/operacoes">
             <span>Voltar</span>
-            ← Operações Unitárias — resumo geral
-          </router-link>
-          <router-link class="topic-nav__link" to="/resumins">
-            <span>Todos</span>
-            Resumins →
+            Operações Unitárias: todos os tópicos →
           </router-link>
         </nav>
       </div>
